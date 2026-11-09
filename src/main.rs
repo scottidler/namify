@@ -8,10 +8,10 @@ use std::fs::OpenOptions;
 use std::io::{BufRead, BufReader, Write};
 use std::path::Path;
 
-// Built-in version from build.rs via env!("GIT_DESCRIBE")
+// Built-in version from build.rs via env!("BUILD_VERSION")
 
 #[derive(Parser, Debug)]
-#[command(author, version = env!("GIT_DESCRIBE"), about, long_about = None)]
+#[command(author, version = env!("BUILD_VERSION"), about, long_about = None)]
 struct Args {
     patterns: Vec<String>,
 }
